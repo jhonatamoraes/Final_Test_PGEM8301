@@ -1,0 +1,15 @@
+                            precision    recall  f1-score   support
+
+               Componentes       1.00      0.97      0.99       159
+                  Corrosão       0.99      0.99      0.99       304
+          Defeito de Solda       1.00      1.00      1.00       229
+                Deformação       0.99      1.00      0.99       312
+Degradação do Revestimento       0.99      0.99      0.99       158
+                  Desgaste       0.99      1.00      1.00       301
+                   Fratura       1.00      0.99      1.00       156
+                    Outros       0.97      0.97      0.97        69
+                    Trinca       0.99      0.99      0.99       312
+
+                  accuracy                           0.99      2000
+                 macro avg       0.99      0.99      0.99      2000
+              weighted avg       0.99      0.99      0.99      2000

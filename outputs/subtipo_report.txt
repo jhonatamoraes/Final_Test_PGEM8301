@@ -1,0 +1,32 @@
+                          precision    recall  f1-score   support
+
+                Abrasivo       0.99      0.93      0.96        72
+             Amassamento       0.96      0.99      0.97        78
+                  Atrito       0.98      1.00      0.99        81
+                 Ausente       1.00      0.98      0.99        81
+               Cavitação       1.00      0.99      0.99        70
+                Completa       1.00      0.97      0.99        75
+              Danificado       0.99      0.96      0.97        78
+           Descascamento       0.99      1.00      0.99        80
+                   Dobra       0.97      0.99      0.98        79
+Empolamento (Blistering)       0.99      0.99      0.99        78
+                  Erosão       0.95      1.00      0.97        78
+               Flambagem       1.00      0.99      0.99        75
+        Fresta (Crevice)       0.99      0.97      0.98        76
+              Localizada       0.92      0.96      0.94        73
+            Longitudinal       0.96      0.94      0.95        84
+               Mordedura       1.00      1.00      1.00        79
+                  Outros       0.97      0.97      0.97        69
+              Ovalização       0.99      0.99      0.99        80
+                 Parcial       0.98      0.99      0.98        81
+              Porosidade       1.00      1.00      1.00        74
+                Profunda       0.96      1.00      0.98        77
+    Sob Isolamento (CUI)       0.99      0.98      0.98        81
+            Sobreposição       1.00      0.99      0.99        76
+             Superficial       0.92      0.93      0.93        73
+             Transversal       0.97      0.96      0.97        78
+                Uniforme       1.00      1.00      1.00        74
+
+                accuracy                           0.98      2000
+               macro avg       0.98      0.98      0.98      2000
+            weighted avg       0.98      0.98      0.98      2000
