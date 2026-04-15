@@ -1,0 +1,261 @@
+tipo,subtipo,tokens,count
+Componentes,Ausente,ausente,332
+Componentes,Ausente,componente,257
+Componentes,Ausente,risco,157
+Componentes,Ausente,suporte,138
+Componentes,Ausente,flange,116
+Componentes,Ausente,linha,108
+Componentes,Ausente,fixação,93
+Componentes,Ausente,parafuso,82
+Componentes,Ausente,falta,70
+Componentes,Ausente,válvula,67
+Componentes,Danificado,danificado,296
+Componentes,Danificado,componente,275
+Componentes,Danificado,suporte,147
+Componentes,Danificado,flange,88
+Componentes,Danificado,válvula,87
+Componentes,Danificado,pintura,77
+Componentes,Danificado,corrosão,70
+Componentes,Danificado,deformação,66
+Componentes,Danificado,visível,65
+Componentes,Danificado,linha,51
+Corrosão,Fresta (Crevice),corrosão,373
+Corrosão,Fresta (Crevice),fresta,361
+Corrosão,Fresta (Crevice),flange,283
+Corrosão,Fresta (Crevice),umidade,190
+Corrosão,Fresta (Crevice),crevice,139
+Corrosão,Fresta (Crevice),área,127
+Corrosão,Fresta (Crevice),pintura,78
+Corrosão,Fresta (Crevice),ferrugem,75
+Corrosão,Fresta (Crevice),profundidade,65
+Corrosão,Fresta (Crevice),ambiente,55
+Corrosão,Localizada,corrosão,374
+Corrosão,Localizada,localizada,358
+Corrosão,Localizada,flange,181
+Corrosão,Localizada,área,169
+Corrosão,Localizada,umidade,160
+Corrosão,Localizada,pintura,144
+Corrosão,Localizada,manchas,121
+Corrosão,Localizada,linha,70
+Corrosão,Localizada,tanque,68
+Corrosão,Localizada,ambiente,54
+Corrosão,Sob Isolamento (CUI),isolamento,526
+Corrosão,Sob Isolamento (CUI),sob,401
+Corrosão,Sob Isolamento (CUI),corrosão,400
+Corrosão,Sob Isolamento (CUI),cui,208
+Corrosão,Sob Isolamento (CUI),detectada,175
+Corrosão,Sob Isolamento (CUI),linha,167
+Corrosão,Sob Isolamento (CUI),área,145
+Corrosão,Sob Isolamento (CUI),umidade,123
+Corrosão,Sob Isolamento (CUI),manchas,120
+Corrosão,Sob Isolamento (CUI),perda,115
+Corrosão,Uniforme,uniforme,370
+Corrosão,Uniforme,corrosão,366
+Corrosão,Uniforme,perda,233
+Corrosão,Uniforme,pintura,200
+Corrosão,Uniforme,tanque,150
+Corrosão,Uniforme,espessura,144
+Corrosão,Uniforme,média,117
+Corrosão,Uniforme,ambiente,107
+Corrosão,Uniforme,umidade,102
+Corrosão,Uniforme,área,97
+Defeito de Solda,Mordedura,solda,399
+Defeito de Solda,Mordedura,mordedura,396
+Defeito de Solda,Mordedura,flange,169
+Defeito de Solda,Mordedura,profundidade,152
+Defeito de Solda,Mordedura,extensão,123
+Defeito de Solda,Mordedura,pintura,119
+Defeito de Solda,Mordedura,linha,106
+Defeito de Solda,Mordedura,bordas,68
+Defeito de Solda,Mordedura,umidade,67
+Defeito de Solda,Mordedura,8,66
+Defeito de Solda,Porosidade,solda,376
+Defeito de Solda,Porosidade,porosidade,358
+Defeito de Solda,Porosidade,bolhas,170
+Defeito de Solda,Porosidade,flange,149
+Defeito de Solda,Porosidade,poros,117
+Defeito de Solda,Porosidade,linha,99
+Defeito de Solda,Porosidade,mm,77
+Defeito de Solda,Porosidade,pintura,70
+Defeito de Solda,Porosidade,severidade,70
+Defeito de Solda,Porosidade,cordão,60
+Defeito de Solda,Sobreposição,solda,383
+Defeito de Solda,Sobreposição,sobreposição,382
+Defeito de Solda,Sobreposição,flange,143
+Defeito de Solda,Sobreposição,linha,119
+Defeito de Solda,Sobreposição,irregular,103
+Defeito de Solda,Sobreposição,cordão,93
+Defeito de Solda,Sobreposição,extensão,90
+Defeito de Solda,Sobreposição,pintura,82
+Defeito de Solda,Sobreposição,10,70
+Defeito de Solda,Sobreposição,defeito,70
+Deformação,Amassamento,amassamento,386
+Deformação,Amassamento,pintura,275
+Deformação,Amassamento,deformação,210
+Deformação,Amassamento,cm,119
+Deformação,Amassamento,área,99
+Deformação,Amassamento,costado,93
+Deformação,Amassamento,tanque,93
+Deformação,Amassamento,flange,83
+Deformação,Amassamento,leve,77
+Deformação,Amassamento,visível,73
+Deformação,Dobra,dobra,401
+Deformação,Dobra,pintura,241
+Deformação,Dobra,deformação,164
+Deformação,Dobra,leve,107
+Deformação,Dobra,tubo,101
+Deformação,Dobra,flange,88
+Deformação,Dobra,visível,85
+Deformação,Dobra,cm,70
+Deformação,Dobra,tubulação,67
+Deformação,Dobra,8,63
+Deformação,Flambagem,flambagem,372
+Deformação,Flambagem,deformação,248
+Deformação,Flambagem,pintura,198
+Deformação,Flambagem,tanque,123
+Deformação,Flambagem,umidade,100
+Deformação,Flambagem,visível,99
+Deformação,Flambagem,costado,94
+Deformação,Flambagem,leve,82
+Deformação,Flambagem,lateral,78
+Deformação,Flambagem,detectada,70
+Deformação,Ovalização,ovalização,398
+Deformação,Ovalização,pintura,180
+Deformação,Ovalização,deformação,176
+Deformação,Ovalização,tubo,164
+Deformação,Ovalização,diâmetro,123
+Deformação,Ovalização,10,111
+Deformação,Ovalização,tubulação,105
+Deformação,Ovalização,8,99
+Deformação,Ovalização,linha,98
+Deformação,Ovalização,leve,93
+Degradação do Revestimento,Descascamento,descascamento,355
+Degradação do Revestimento,Descascamento,revestimento,324
+Degradação do Revestimento,Descascamento,área,246
+Degradação do Revestimento,Descascamento,umidade,232
+Degradação do Revestimento,Descascamento,pintura,152
+Degradação do Revestimento,Descascamento,tanque,137
+Degradação do Revestimento,Descascamento,flange,106
+Degradação do Revestimento,Descascamento,cm,84
+Degradação do Revestimento,Descascamento,áreas,79
+Degradação do Revestimento,Descascamento,costado,69
+Degradação do Revestimento,Empolamento (Blistering),revestimento,353
+Degradação do Revestimento,Empolamento (Blistering),empolamento,325
+Degradação do Revestimento,Empolamento (Blistering),bolhas,295
+Degradação do Revestimento,Empolamento (Blistering),umidade,218
+Degradação do Revestimento,Empolamento (Blistering),blistering,171
+Degradação do Revestimento,Empolamento (Blistering),área,127
+Degradação do Revestimento,Empolamento (Blistering),tanque,124
+Degradação do Revestimento,Empolamento (Blistering),pintura,108
+Degradação do Revestimento,Empolamento (Blistering),flange,78
+Degradação do Revestimento,Empolamento (Blistering),cm,75
+Desgaste,Abrasivo,desgaste,359
+Desgaste,Abrasivo,abrasivo,354
+Desgaste,Abrasivo,perda,259
+Desgaste,Abrasivo,superfície,121
+Desgaste,Abrasivo,material,111
+Desgaste,Abrasivo,linha,89
+Desgaste,Abrasivo,partículas,77
+Desgaste,Abrasivo,espessura,73
+Desgaste,Abrasivo,pintura,71
+Desgaste,Abrasivo,mm,69
+Desgaste,Atrito,atrito,404
+Desgaste,Atrito,desgaste,382
+Desgaste,Atrito,perda,228
+Desgaste,Atrito,lubrificação,170
+Desgaste,Atrito,superfície,136
+Desgaste,Atrito,material,104
+Desgaste,Atrito,eixo,100
+Desgaste,Atrito,flange,80
+Desgaste,Atrito,deficiente,71
+Desgaste,Atrito,mm,70
+Desgaste,Cavitação,cavitação,345
+Desgaste,Cavitação,bomba,234
+Desgaste,Cavitação,desgaste,168
+Desgaste,Cavitação,perda,133
+Desgaste,Cavitação,superfície,100
+Desgaste,Cavitação,material,81
+Desgaste,Cavitação,irregular,76
+Desgaste,Cavitação,ruído,68
+Desgaste,Cavitação,detectada,67
+Desgaste,Cavitação,rotor,62
+Desgaste,Erosão,erosão,342
+Desgaste,Erosão,perda,302
+Desgaste,Erosão,desgaste,158
+Desgaste,Erosão,superfície,124
+Desgaste,Erosão,linha,116
+Desgaste,Erosão,material,115
+Desgaste,Erosão,espessura,106
+Desgaste,Erosão,pintura,101
+Desgaste,Erosão,mm,89
+Desgaste,Erosão,área,84
+Fratura,Completa,fratura,380
+Fratura,Completa,completa,366
+Fratura,Completa,total,184
+Fratura,Completa,ruptura,160
+Fratura,Completa,flange,81
+Fratura,Completa,suporte,80
+Fratura,Completa,linha,79
+Fratura,Completa,visível,63
+Fratura,Completa,ambiente,58
+Fratura,Completa,área,56
+Fratura,Parcial,parcial,418
+Fratura,Parcial,fratura,381
+Fratura,Parcial,extensão,162
+Fratura,Parcial,fissura,139
+Fratura,Parcial,pintura,109
+Fratura,Parcial,flange,108
+Fratura,Parcial,solda,92
+Fratura,Parcial,suporte,79
+Fratura,Parcial,umidade,79
+Fratura,Parcial,ambiente,67
+Outros,Outros,flange,71
+Outros,Outros,limpeza,67
+Outros,Outros,recomendada,57
+Outros,Outros,área,55
+Outros,Outros,sujeira,52
+Outros,Outros,anomalia,51
+Outros,Outros,outros,51
+Outros,Outros,estranho,45
+Outros,Outros,resíduos,45
+Outros,Outros,inspeção,40
+Trinca,Longitudinal,longitudinal,415
+Trinca,Longitudinal,trinca,409
+Trinca,Longitudinal,extensão,177
+Trinca,Longitudinal,pintura,137
+Trinca,Longitudinal,severidade,128
+Trinca,Longitudinal,costado,119
+Trinca,Longitudinal,umidade,107
+Trinca,Longitudinal,flange,95
+Trinca,Longitudinal,linha,83
+Trinca,Longitudinal,solda,76
+Trinca,Profunda,profunda,380
+Trinca,Profunda,trinca,380
+Trinca,Profunda,extensão,197
+Trinca,Profunda,flange,136
+Trinca,Profunda,alta,120
+Trinca,Profunda,umidade,114
+Trinca,Profunda,pintura,112
+Trinca,Profunda,severidade,105
+Trinca,Profunda,solda,90
+Trinca,Profunda,linha,84
+Trinca,Superficial,superficial,340
+Trinca,Superficial,trinca,312
+Trinca,Superficial,extensão,171
+Trinca,Superficial,flange,159
+Trinca,Superficial,pintura,149
+Trinca,Superficial,solda,91
+Trinca,Superficial,umidade,86
+Trinca,Superficial,costado,72
+Trinca,Superficial,leve,64
+Trinca,Superficial,linha,61
+Trinca,Transversal,transversal,389
+Trinca,Transversal,trinca,381
+Trinca,Transversal,extensão,168
+Trinca,Transversal,flange,155
+Trinca,Transversal,severidade,121
+Trinca,Transversal,pintura,119
+Trinca,Transversal,umidade,92
+Trinca,Transversal,costado,81
+Trinca,Transversal,solda,81
+Trinca,Transversal,linha,70

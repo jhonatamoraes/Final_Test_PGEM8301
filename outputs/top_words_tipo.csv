@@ -1,0 +1,91 @@
+tipo,tokens,count
+Componentes,componente,532
+Componentes,ausente,333
+Componentes,danificado,298
+Componentes,suporte,285
+Componentes,risco,207
+Componentes,flange,204
+Componentes,linha,159
+Componentes,válvula,154
+Componentes,fixação,111
+Componentes,urgente,103
+Corrosão,corrosão,1513
+Corrosão,isolamento,594
+Corrosão,flange,576
+Corrosão,umidade,575
+Corrosão,área,538
+Corrosão,pintura,468
+Corrosão,sob,426
+Corrosão,perda,424
+Corrosão,localizada,418
+Corrosão,uniforme,373
+Defeito de Solda,solda,1158
+Defeito de Solda,flange,461
+Defeito de Solda,mordedura,396
+Defeito de Solda,sobreposição,382
+Defeito de Solda,porosidade,370
+Defeito de Solda,linha,324
+Defeito de Solda,pintura,271
+Defeito de Solda,extensão,245
+Defeito de Solda,cordão,213
+Defeito de Solda,bolhas,196
+Deformação,pintura,894
+Deformação,deformação,798
+Deformação,dobra,412
+Deformação,ovalização,401
+Deformação,amassamento,393
+Deformação,flambagem,372
+Deformação,leve,359
+Deformação,tubo,353
+Deformação,visível,292
+Deformação,tanque,269
+Degradação do Revestimento,revestimento,677
+Degradação do Revestimento,umidade,450
+Degradação do Revestimento,área,373
+Degradação do Revestimento,descascamento,363
+Degradação do Revestimento,bolhas,330
+Degradação do Revestimento,empolamento,325
+Degradação do Revestimento,tanque,261
+Degradação do Revestimento,pintura,260
+Degradação do Revestimento,flange,184
+Degradação do Revestimento,blistering,171
+Desgaste,desgaste,1067
+Desgaste,perda,922
+Desgaste,superfície,481
+Desgaste,atrito,418
+Desgaste,material,411
+Desgaste,erosão,378
+Desgaste,abrasivo,376
+Desgaste,cavitação,345
+Desgaste,bomba,341
+Desgaste,linha,324
+Fratura,fratura,761
+Fratura,parcial,419
+Fratura,completa,370
+Fratura,extensão,214
+Fratura,total,195
+Fratura,flange,189
+Fratura,ruptura,175
+Fratura,pintura,164
+Fratura,suporte,159
+Fratura,fissura,146
+Outros,flange,71
+Outros,limpeza,67
+Outros,recomendada,57
+Outros,área,55
+Outros,sujeira,52
+Outros,anomalia,51
+Outros,outros,51
+Outros,estranho,45
+Outros,resíduos,45
+Outros,inspeção,40
+Trinca,trinca,1482
+Trinca,extensão,713
+Trinca,flange,545
+Trinca,pintura,517
+Trinca,longitudinal,516
+Trinca,superficial,429
+Trinca,transversal,416
+Trinca,profunda,413
+Trinca,umidade,399
+Trinca,severidade,395
